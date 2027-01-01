@@ -1,0 +1,5 @@
+[links]
+"nvim" = "~/.config/nvim"
+"kitty" = "~/.config/kitty"
+"ghostty" = "~/.config/ghostty"
+"wezterm.lua" = "~/.wezterm.lua"
