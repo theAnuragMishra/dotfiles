@@ -5,9 +5,14 @@
 ---@type LazySpec
 return {
   "AstroNvim/astrocommunity",
+  -- {dir = "/Users/anurag/Coding/external/astrocommunity/"},
   { import = "astrocommunity.pack.lua" },
   { import = "astrocommunity.pack.cpp" },
-  { import = "astrocommunity.colorscheme.catppuccin" },
+  -- { import = "astrocommunity.colorscheme.catppuccin" },
+  -- { import = "astrocommunity.colorscheme.gruvbox-nvim" },
+  { import = "astrocommunity.colorscheme.everforest" },
+  -- { import = "astrocommunity.colorscheme.gruber-darker-nvim" },
+  { import = "astrocommunity.colorscheme.melange-nvim" },
   { import = "astrocommunity.syntax.vim-sandwich" },
   { import = "astrocommunity.file-explorer.oil-nvim" },
   -- { import = "astrocommunity.motion.leap-nvim" },
@@ -17,7 +22,7 @@ return {
   { import = "astrocommunity.pack.typescript-all-in-one" },
   { import = "astrocommunity.pack.rust" },
   { import = "astrocommunity.pack.sql" },
-  { import = "astrocommunity.pack.python" },
+  { import = "astrocommunity.pack.python.base" },
   { import = "astrocommunity.pack.python.ruff" },
   { import = "astrocommunity.pack.python.basedpyright" },
   { import = "astrocommunity.pack.markdown" },
@@ -28,8 +33,9 @@ return {
   { import = "astrocommunity.pack.astro" },
   { import = "astrocommunity.pack.zig" },
   { import = "astrocommunity.pack.docker" },
-  { import = "astrocommunity.pack.elixir-phoenix" },
+  -- { import = "astrocommunity.pack.elixir-phoenix" },
   { import = "astrocommunity.pack.proto" },
-  { import = "astrocommunity.markdown-and-latex.glow-nvim" },
+  { import = "astrocommunity.markdown-and-latex.render-markdown-nvim" },
+  -- { import = "astrocommunity.snippet.mini-snippets" },
   -- import/override with your plugins folder
 }
